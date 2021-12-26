@@ -12,3 +12,4 @@ Programs to install when setting up new machine (in no particular order)
  - neovim
  - i3 window manager
  - tmux
+ - compton
