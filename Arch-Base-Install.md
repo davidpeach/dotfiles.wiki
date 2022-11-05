@@ -2,6 +2,8 @@ Make a usb installer for Arch Linux.
 
 Plug in to PC and boot to USB drive.
 
+## Initial setup and wifi connection
+
 Launch `iwctl` program and connect to wifi network.
 
 ```bash
@@ -39,6 +41,8 @@ mkswap    /dev/sda2
 swapon /dev/sda2
 mkfs.fat -F32 /dev/sda1 (for EFI system)
 ```
+
+## Mounting to system for installation
 
 ```bash
 mount /dev/sda3 /mnt
