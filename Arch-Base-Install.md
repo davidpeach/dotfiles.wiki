@@ -59,3 +59,15 @@ genfstab -U /mnt >> /mnt/etc/fstab
 ```bash
 arch-chroot /mnt
 ```
+
+```bash
+ln -sf /usr/share/zoneinfo/Europe/London /etc/localtime
+```
+
+```bash
+hwclock --systohc
+```
+
+```bash
+pacman -S nano 
+```
